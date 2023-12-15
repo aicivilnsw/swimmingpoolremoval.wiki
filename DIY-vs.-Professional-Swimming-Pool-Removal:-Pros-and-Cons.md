@@ -1,6 +1,6 @@
 Thinking about getting rid of your swimming pool? Wondering if you should do it yourself or ask the experts? We're here to help you figure it out. In this guide, we'll talk about the good and not-so-good parts of doing it on your own and hiring professionals. Whether you want to do things yourself or let the pros handle it, understanding the good and bad sides can make your [pool removal] decision easier. Let's get started!
 
-<a hrefs="[swimming pool removal](https://aicivil.com.au/pool-removal/)>Swimming pool removal Sydney</a>
+[swimming pool removal](https://aicivil.com.au/pool-removal/)
 
 
 DIY Swimming Pool Removal
